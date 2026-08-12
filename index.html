@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>शिवगर्जना मित्र मंडळ — रासाईनगर, विठ्ठलवाडी, देहू</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Devanagari+Marathi:ital@0;1&family=Khand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======== जिवंत तोरण (living marigold torana, JS-strung) ======== -->
+<svg data-garland="main" aria-hidden="true" style="position:fixed;top:0;left:0;width:100%;height:130px;z-index:50;pointer-events:none;overflow:visible"></svg>
+
+<!-- floating logo, independent of nav height -->
+<a href="#home" aria-label="शिवगर्जना मित्र मंडळ — मुख्यपृष्ठ" style="position:fixed;top:34px;left:26px;z-index:45">
+  <img id="sgm-logo" src="assets/logo.jpeg" alt="शिवगर्जना मित्र मंडळ लोगो" width="1440" height="1888" style="display:block;width:auto;height:140px;transition:height 400ms ease;mix-blend-mode:lighten;filter:drop-shadow(0 3px 10px rgba(15,7,5,0.65))" onerror="this.style.display='none';document.getElementById('sgm-logo-fallback').style.display='flex'">
+  <span id="sgm-logo-fallback" style="display:none;height:140px;width:110px;align-items:center;justify-content:center;font-family:'Yatra One',cursive;font-size:2.6rem;color:#F2D8A7;text-shadow:0 3px 10px rgba(15,7,5,0.65)">ॐ</span>
+</a>
+
+<!-- ======== NAV ======== -->
+<nav id="sgm-nav" aria-label="मुख्य दिशादर्शन" style="position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 28px;border-bottom:1px solid transparent;transition:background 400ms ease,padding 400ms ease,border-color 400ms ease">
+  <div class="sgm-spacer" style="width:150px;flex:none"></div>
+  <div id="sgm-navlinks" class="sgm-navlinks" style="display:flex;gap:26px;font-family:'Khand',sans-serif;font-weight:600;font-size:0.95rem"></div>
+  <a href="#dengi" class="sgm-donate-nav" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.95rem;border:1px solid #C89B3C;color:#F2D8A7;padding:8px 20px;transition:border-color 250ms ease,background 250ms ease">देणगी द्या</a>
+</nav>
+
+<!-- ======== HERO ======== -->
+<header id="home" class="sgm-hero" style="padding:130px 24px 96px;text-align:center;background:url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;160&quot; height=&quot;160&quot;><text x=&quot;40&quot; y=&quot;48&quot; font-size=&quot;30&quot; fill=&quot;%23C89B3C&quot; fill-opacity=&quot;0.055&quot; font-family=&quot;serif&quot;>ॐ</text><text x=&quot;118&quot; y=&quot;128&quot; font-size=&quot;30&quot; fill=&quot;%23C89B3C&quot; fill-opacity=&quot;0.055&quot; font-family=&quot;serif&quot;>ॐ</text></svg>')">
+  <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.9rem;color:#C89B3C">॥ श्री गणेशाय नमः ॥</div>
+  <!-- carved makhar arch with मूर्ती inside -->
+  <div data-reveal="" class="sgm-arch-wrap" style="position:relative;width:min(420px,88vw);aspect-ratio:440/560;margin:40px auto 0">
+    <svg class="sgm-arch-orn" viewBox="0 0 440 560" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible">
+      <path d="M20 556 V240 A200 200 0 0 1 420 240 V556" fill="none" stroke="#C89B3C" stroke-width="2.5"></path>
+      <path d="M32 556 V242 A188 188 0 0 1 408 242 V556" fill="none" stroke="#8A6420" stroke-width="1"></path>
+      <path d="M8 556 H432" stroke="#C89B3C" stroke-width="2.5"></path>
+      <path d="M220 6 l7 12 l-7 12 l-7 -12 Z" fill="#C89B3C"></path>
+      <circle cx="220" cy="36" r="5" fill="none" stroke="#C89B3C" stroke-width="2"></circle>
+      <path d="M20 250 l8 8 l-8 8 l-8 -8 Z" fill="#C89B3C"></path>
+      <path d="M420 250 l8 8 l-8 8 l-8 -8 Z" fill="#C89B3C"></path>
+    </svg>
+    <img class="sgm-hero-img" src="uploads/Hero image.jpeg" alt="श्रींची मूर्ती" width="1198" height="1600" loading="lazy" style="position:absolute;left:9.1%;right:9.1%;top:7.2%;bottom:7.2%;width:81.8%;height:85.6%;object-fit:cover;border-radius:999px 999px 0 0">
+  </div>
+  <h1 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(2.6rem,7vw,5.5rem);line-height:1.35;margin:44px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">शिवगर्जना मित्र मंडळ</h1>
+  <p data-reveal="" style="margin:14px 0 0;font-size:1.2rem;color:#EDDCC2">रासाईनगर, विठ्ठलवाडी, देहू – ४१२१०९</p>
+  <div data-reveal="" style="display:inline-flex;align-items:center;gap:12px;margin-top:20px;font-family:'Khand',sans-serif;font-weight:600;font-size:0.95rem;color:#F2D8A7">
+    <span style="color:#C89B3C">◆</span><span>स्थापना — २०१५</span><span style="color:#C89B3C">◆</span>
+  </div>
+  <p data-reveal="" style="max-width:560px;margin:26px auto 0;font-size:1.1rem;line-height:1.8;color:#D9BE96;font-style:italic">भक्ती, बंधुता आणि सेवेचा अकरा दिवसांचा सोहळा</p>
+  <div data-reveal="" style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:38px">
+    <a href="#utsav" class="sgm-btn-outline" style="font-family: Helvetica; font-weight: 600; font-size: 1rem; border: 1px solid #C89B3C; color: #F2D8A7; padding: 13px 30px; transition: border-color 250ms ease,background 250ms ease">उत्सव कार्यक्रम</a>
+    <a href="#dengi" class="sgm-btn-fill" style="font-family: 'Tiro Devanagari Marathi'; font-weight: 600; font-size: 1rem; background: #E4572E; color: #FAF3E3; padding: 13px 30px; border: 1px solid #E4572E; transition: transform 250ms ease,filter 250ms ease">देणगी द्या</a>
+  </div>
+  <div data-reveal="" style="margin-top:56px">
+    <div id="sgm-cd-label" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C;margin-bottom:16px">गणेश चतुर्थीसाठी उरले</div>
+    <div id="sgm-cd-row" style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+      <div class="sgm-cd-box" style="min-width:78px;border:1px solid rgba(200,155,60,0.5);padding:14px 8px 10px;background:rgba(15,7,5,0.35)">
+        <div id="cd-d" style="font-family:'Khand',sans-serif;font-weight:700;font-size:2.1rem;line-height:1;color:#F2D8A7">००</div>
+        <div style="font-family:'Khand',sans-serif;font-size:0.8rem;color:#C89B3C;margin-top:8px">दिवस</div>
+      </div>
+      <div class="sgm-cd-box" style="min-width:78px;border:1px solid rgba(200,155,60,0.5);padding:14px 8px 10px;background:rgba(15,7,5,0.35)">
+        <div id="cd-h" style="font-family:'Khand',sans-serif;font-weight:700;font-size:2.1rem;line-height:1;color:#F2D8A7">००</div>
+        <div style="font-family:'Khand',sans-serif;font-size:0.8rem;color:#C89B3C;margin-top:8px">तास</div>
+      </div>
+      <div class="sgm-cd-box" style="min-width:78px;border:1px solid rgba(200,155,60,0.5);padding:14px 8px 10px;background:rgba(15,7,5,0.35)">
+        <div id="cd-m" style="font-family:'Khand',sans-serif;font-weight:700;font-size:2.1rem;line-height:1;color:#F2D8A7">००</div>
+        <div style="font-family:'Khand',sans-serif;font-size:0.8rem;color:#C89B3C;margin-top:8px">मिनिटे</div>
+      </div>
+      <div class="sgm-cd-box" style="min-width:78px;border:1px solid rgba(200,155,60,0.5);padding:14px 8px 10px;background:rgba(15,7,5,0.35)">
+        <div id="cd-s" style="font-family:'Khand',sans-serif;font-weight:700;font-size:2.1rem;line-height:1;color:#F2D8A7">००</div>
+        <div style="font-family:'Khand',sans-serif;font-size:0.8rem;color:#C89B3C;margin-top:8px">सेकंद</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ======== आमच्याविषयी (parchment band) ======== -->
+<section id="aamchya" style="background:#FAF3E3;color:#3B2413;padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.6;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:44px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#8A6420">आमच्याविषयी</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;color:#6E1414">मंडळाची वाटचाल</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <p data-reveal="" style="max-width:740px;margin:0 auto;font-size:1.15rem;line-height:1.9;text-align:center">सन २०१५ मध्ये रसाईनगर, विठ्ठलवाडी येथील काही तरुणांनी एकत्र येऊन शिवगर्जना मित्र मंडळाची स्थापना केली. गणेशोत्सव हा केवळ उत्सव नसून समाजाला एकत्र बांधणारा दुवा आहे, या भावनेतून मंडळाची वाटचाल सुरू झाली. गेल्या अकरा वर्षांत मंडळाने पारंपरिक भक्तिभाव जपत सामाजिक बांधिलकीही तितक्याच निष्ठेने सांभाळली आहे.</p>
+  <div id="sgm-stats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:22px;max-width:900px;margin:56px auto 0"></div>
+</section>
+
+<!-- ======== उत्सव सोहळा (पालखी मार्ग timeline) ======== -->
+<section id="utsav" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:52px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">श्री गणेशोत्सव</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">उत्सव सोहळा</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div class="sgm-timeline" style="max-width:720px;margin:0 auto;position:relative;padding-left:64px">
+    <div class="sgm-rail" style="position:absolute;left:22px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,transparent,#C89B3C 6%,#C89B3C 94%,transparent)"></div>
+    <div id="sgm-timeline-list"></div>
+  </div>
+</section>
+
+<!-- ======== मूर्ती दालन (year scrubber) ======== -->
+<section id="murti" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">इ.स. २०१५ – २०२६</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">मूर्ती दालन</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div data-reveal="" style="max-width:480px;margin:0 auto">
+    <div style="position:relative;aspect-ratio:3/4;border:1px solid #C89B3C;background:#240606;padding:10px">
+      <div id="sgm-idols"></div>
+    </div>
+    <div style="text-align:center;margin-top:22px">
+      <div id="idol-year" style="font-family:'Khand',sans-serif;font-weight:700;font-size:1.6rem;color:#F2D8A7">इ.स. २०२६</div>
+      <div style="font-size:0.98rem;color:#D9BE96;margin-top:4px">[या वर्षीच्या मूर्तीचे वर्णन येथे]</div>
+    </div>
+    <input id="idol-range" type="range" min="0" max="11" value="11" step="1" aria-label="वर्ष निवडा" style="width:100%;margin-top:22px;accent-color:#C89B3C;cursor:ew-resize">
+    <div style="display:flex;justify-content:space-between;font-family:'Khand',sans-serif;font-size:0.85rem;color:#C89B3C;margin-top:6px"><span>२०१५</span><span>२०२६</span></div>
+  </div>
+</section>
+
+<!-- ======== क्षणचित्रे (gallery) ======== -->
+<section id="kshan" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">आठवणींचा खजिना</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">क्षणचित्रे</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div id="sgm-gallery" style="columns:280px;column-gap:18px;max-width:1100px;margin:0 auto"></div>
+</section>
+
+<!-- ======== सामाजिक उपक्रम ======== -->
+<section id="upakram" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">सेवा हीच खरी भक्ती</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">सामाजिक उपक्रम</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div id="sgm-seva" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:1100px;margin:0 auto"></div>
+</section>
+
+<!-- ======== मंडळ कार्यकारिणी ======== -->
+<section id="karyakarini" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">कार्यकर्ते</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">मंडळ कार्यकारिणी</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div id="sgm-committee" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;max-width:1100px;margin:0 auto"></div>
+</section>
+
+<!-- ======== सहभागी व्हा / देणगी (velvet band) ======== -->
+<section id="dengi" style="background:#6E1414;padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.6;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">देणगी</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">सहभागी व्हा</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:44px;max-width:940px;margin:0 auto;align-items:center">
+    <div data-reveal="">
+      <p style="margin:0 0 26px;font-size:1.15rem;line-height:1.85;color:#EDDCC2">मंडळाच्या सामाजिक उपक्रमांसाठी आपले योगदान मोलाचे आहे.</p>
+      <div style="display:grid;gap:0;border-top:1px solid rgba(200,155,60,0.4)">
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:13px 2px;border-bottom:1px solid rgba(200,155,60,0.4)"><span style="font-family:'Khand',sans-serif;font-weight:600;color:#C89B3C;font-size:0.92rem">बँकेचे नाव</span><span style="color:#EDDCC2">[बँकेचे नाव येथे]</span></div>
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:13px 2px;border-bottom:1px solid rgba(200,155,60,0.4)"><span style="font-family:'Khand',sans-serif;font-weight:600;color:#C89B3C;font-size:0.92rem">खाते क्रमांक</span><span style="color:#EDDCC2">[खाते क्रमांक येथे]</span></div>
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:13px 2px;border-bottom:1px solid rgba(200,155,60,0.4)"><span style="font-family:'Khand',sans-serif;font-weight:600;color:#C89B3C;font-size:0.92rem">IFSC कोड</span><span style="color:#EDDCC2">[IFSC येथे]</span></div>
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:13px 2px;border-bottom:1px solid rgba(200,155,60,0.4)"><span style="font-family:'Khand',sans-serif;font-weight:600;color:#C89B3C;font-size:0.92rem">UPI आयडी</span><span style="color:#EDDCC2">[mandal@upi येथे]</span></div>
+      </div>
+      <a href="#" class="sgm-btn-fill" style="display: inline-block; margin-top: 30px; font-family: 'Tiro Devanagari Marathi'; font-weight: 600; font-size: 1rem; background: #E4572E; color: #FAF3E3; padding: 13px 32px; border: 1px solid #E4572E; transition: transform 250ms ease,filter 250ms ease">देणगी द्या</a>
+    </div>
+    <div data-reveal="" style="justify-self:center;text-align:center">
+      <div style="width:230px;height:230px;border:2px dashed #C89B3C;background:repeating-linear-gradient(45deg,rgba(200,155,60,0.06),rgba(200,155,60,0.06) 10px,transparent 10px,transparent 20px);display:flex;align-items:center;justify-content:center">
+        <span style="font-family:'Khand',sans-serif;font-weight:600;color:#C89B3C;font-size:0.95rem">UPI QR कोड येथे</span>
+      </div>
+      <div style="font-family:'Khand',sans-serif;font-size:0.85rem;color:#C89B3C;margin-top:14px">स्कॅन करा · देणगी द्या</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== संपर्क ======== -->
+<section id="sampark" style="padding:clamp(56px,8vw,96px) 24px">
+  <svg data-garland="mini" aria-hidden="true" style="display:block;width:min(620px,90%);height:64px;margin:0 auto 36px;opacity:0.55;overflow:visible"></svg>
+  <div style="text-align:center;margin-bottom:48px">
+    <div data-reveal="" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.85rem;color:#C89B3C">भेट द्या</div>
+    <h2 data-reveal="" style="font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 0;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">संपर्क</h2>
+    <div data-reveal="" style="width:90px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#C89B3C,transparent)"></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:940px;margin:0 auto">
+    <div data-reveal="" style="border:1px solid rgba(200,155,60,0.45);padding:28px 26px;background:rgba(110,20,20,0.32)">
+      <div style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.9rem;color:#C89B3C;margin-bottom:12px">पत्ता</div>
+      <address style="font-style:normal;font-size:1.08rem;line-height:1.85;color:#EDDCC2">शिवगर्जना मित्र मंडळ,<br>संत तुकाराम रहीवासी मंडळ,<br>रासाईनगर, विठ्ठलवाडी,<br>देहू – ४१२१०९</address>
+      <div style="font-family:'Khand',sans-serif;font-size:0.9rem;color:#C89B3C;margin-top:14px">रजि. नं. : पुणे/०००१२७५/२०२४</div>
+    </div>
+    <div data-reveal="" style="border:1px solid rgba(200,155,60,0.45);padding:28px 26px;background:rgba(110,20,20,0.32)">
+      <div style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.9rem;color:#C89B3C;margin-bottom:12px">संपर्क</div>
+      <p style="margin:0;font-size:1.08rem;line-height:1.85;color:#EDDCC2">दूरध्वनी : +९१ ९८३४९७२१९६<br>ईमेल : shivgarjanamitramandal@gmail.com</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
+        <a href="#" class="sgm-social" aria-label="WhatsApp" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.88rem;border:1px solid rgba(200,155,60,0.55);color:#F2D8A7;padding:7px 16px;transition:border-color 250ms ease">WhatsApp</a>
+        <a href="#" class="sgm-social" aria-label="Instagram" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.88rem;border:1px solid rgba(200,155,60,0.55);color:#F2D8A7;padding:7px 16px;transition:border-color 250ms ease">Instagram</a>
+        <a href="#" class="sgm-social" aria-label="Facebook" style="font-family:'Khand',sans-serif;font-weight:600;font-size:0.88rem;border:1px solid rgba(200,155,60,0.55);color:#F2D8A7;padding:7px 16px;transition:border-color 250ms ease">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <div data-reveal="" style="max-width:940px;margin:22px auto 0;border:1px solid rgba(200,155,60,0.45)">
+    <iframe title="मंडळाचे स्थान — Google Maps" src="https://www.google.com/maps?q=Trimurti+Villa,18.7128995,73.7774982&z=17&output=embed" width="100%" height="300" style="display:block;border:0;filter:grayscale(0.15) sepia(0.15) saturate(1.1)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
+  <div style="max-width:940px;margin:14px auto 0;text-align:center">
+    <a href="https://maps.app.goo.gl/HqmCjVJ6dfs7j9qEA" target="_blank" rel="noopener" class="sgm-social" style="display:inline-block;font-family:'Khand',sans-serif;font-weight:600;font-size:0.9rem;border:1px solid rgba(200,155,60,0.55);color:#F2D8A7;padding:9px 22px;transition:border-color 250ms ease">Google Maps वर दिशादर्शन मिळवा</a>
+  </div>
+</section>
+
+<!-- ======== तळटीप ======== -->
+<footer style="background:#0F0705;text-align:center;padding:72px 24px 52px">
+  <div style="font-family:'Tiro Devanagari Marathi',serif;font-size:clamp(1.4rem,3.4vw,2.3rem);line-height:1.5;background:linear-gradient(135deg,#8A6420,#C89B3C 40%,#F2D8A7 55%,#C89B3C 70%,#8A6420);-webkit-background-clip:text;background-clip:text;color:transparent">॥ गणपती बाप्पा मोरया · मंगलमूर्ती मोरया ॥</div>
+  <p style="margin:26px 0 0;font-size:0.98rem;color:#A98B5E">© २०२६ शिवगर्जना मित्र मंडळ, रासाईनगर, विठ्ठलवाडी, देहू – ४१२१०९<br>रजि. नं. : पुणे/०००१२७५/२०२४</p>
+</footer>
+
+<!-- ======== LIGHTBOX ======== -->
+<div id="sgm-lightbox" role="dialog" aria-label="क्षणचित्र मोठ्या आकारात" style="display:none;position:fixed;inset:0;z-index:80;background:rgba(15,7,5,0.94);align-items:center;justify-content:center;flex-direction:column;gap:16px;cursor:zoom-out;padding:24px">
+  <img id="sgm-lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style="max-width:88vw;max-height:78vh;border:1px solid #C89B3C;padding:6px;background:#2A0707">
+  <div id="sgm-lightbox-cap" style="font-family:'Khand',sans-serif;color:#D9BE96"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

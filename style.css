@@ -1,0 +1,39 @@
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;color:#EDDCC2;font-family:'Tiro Devanagari Marathi',serif;overflow-x:clip;
+  background:
+    radial-gradient(1100px 540px at 50% -80px, rgba(242,216,167,0.07), transparent 65%),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104"><g fill="none" stroke="%23C89B3C" stroke-opacity="0.05"><circle cx="52" cy="52" r="15"/><circle cx="52" cy="52" r="4.5"/><path d="M52 24c15 9 15 24 0 30c-15-6-15-21 0-30Z" transform="rotate(45 52 52)"/><circle cx="0" cy="0" r="9"/><circle cx="104" cy="104" r="9"/></g></svg>'),
+    #3B0A0A}
+a{color:#F2D8A7;text-decoration:none}
+a:hover{color:#E4572E}
+::selection{background:#C89B3C;color:#3B0A0A}
+:focus-visible{outline:2px solid #F2D8A7;outline-offset:3px}
+img{max-width:100%}
+
+/* ===== hover states (converted from design-tool style-hover hints) ===== */
+.sgm-navlink:hover{color:#F2D8A7 !important}
+.sgm-donate-nav:hover{border-color:#F2D8A7;background:rgba(200,155,60,0.12)}
+.sgm-btn-outline:hover{border-color:#F2D8A7;background:rgba(200,155,60,0.12);color:#F2D8A7}
+.sgm-btn-fill:hover{transform:translateY(-2px);filter:brightness(1.06);color:#FAF3E3}
+.sgm-gallery-figure:hover{border-color:#F2D8A7;transform:translateY(-2px)}
+.sgm-seva-card:hover{border-color:#F2D8A7;transform:translateY(-2px)}
+.sgm-committee-card:hover{border-color:#F2D8A7;transform:translateY(-2px)}
+.sgm-social:hover{border-color:#F2D8A7}
+
+@media (max-width:1023px){.sgm-navlinks{gap:16px !important;font-size:0.88rem !important}}
+@media (max-width:767px){
+.sgm-navlinks{display:none !important}
+.sgm-spacer{width:96px !important}
+#sgm-nav{padding:12px 16px !important}
+.sgm-arch-orn{display:none !important}
+.sgm-arch-wrap{border:1.5px solid #C89B3C;border-radius:999px 999px 0 0;padding:9px;box-sizing:border-box}
+.sgm-hero-img{left:9px !important;top:9px !important;width:calc(100% - 18px) !important;height:calc(100% - 18px) !important;border-radius:991px 991px 0 0}
+.sgm-hero{padding-top:150px !important}
+.sgm-timeline{padding-left:48px !important}
+.sgm-rail{left:14px !important}
+.sgm-lamp{left:-42px !important}
+.sgm-cd-box{min-width:66px !important}
+section{padding-left:18px !important;padding-right:18px !important}
+}
+@media (max-width:389px){.sgm-cd-box{min-width:58px !important}}
+@media (prefers-reduced-motion: reduce){*{transition:none !important;animation:none !important}html{scroll-behavior:auto}}
