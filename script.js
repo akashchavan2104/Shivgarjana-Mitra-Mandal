@@ -85,10 +85,22 @@
         style="position:absolute;left:10px;top:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:cover;opacity:0;transition:opacity 500ms ease">`
     ).join("");
 
-    document.getElementById("sgm-gallery").innerHTML = gallery.map(ph =>
-      `<figure data-reveal class="sgm-gallery-figure" style="margin:0 0 18px;break-inside:avoid;background:#2A0707;padding:6px;border:1px solid rgba(200,155,60,0.5);cursor:zoom-in;transition:transform 300ms cubic-bezier(.2,.7,.3,1),border-color 300ms ease">
-        <img src="${ph.src}" alt="${esc(ph.alt)}" width="${ph.w}" height="${ph.h}" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid rgba(200,155,60,0.45)">
-      </figure>`
+    document.getElementById("sgm-gallery-track").innerHTML = gallery.map((ph, i) =>
+      `<div class="sgm-gallery-slide${i === 0 ? " is-active" : ""}" data-slide="${i}">
+        <div class="sgm-frame">
+          <span class="sgm-frame-corner tl" aria-hidden="true"></span>
+          <span class="sgm-frame-corner tr" aria-hidden="true"></span>
+          <span class="sgm-frame-corner bl" aria-hidden="true"></span>
+          <span class="sgm-frame-corner br" aria-hidden="true"></span>
+          <div class="sgm-frame-photo">
+            <img src="${ph.src}" alt="${esc(ph.alt)}" width="${ph.w}" height="${ph.h}" loading="${i === 0 ? "eager" : "lazy"}">
+          </div>
+        </div>
+      </div>`
+    ).join("");
+
+    document.getElementById("sgm-gallery-dots").innerHTML = gallery.map((ph, i) =>
+      `<button type="button" class="sgm-gallery-dot${i === 0 ? " is-active" : ""}" data-dot="${i}" aria-label="क्षणचित्र ${dv(i + 1)}"></button>`
     ).join("");
 
     document.getElementById("sgm-seva").innerHTML = seva.map(s =>
@@ -280,11 +292,47 @@
       range.addEventListener("input", set); set();
     }
 
+    // क्षणचित्रे slideshow
+    const track = document.getElementById("sgm-gallery-track");
+    const dotsWrap = document.getElementById("sgm-gallery-dots");
+    const prevBtn = document.getElementById("sgm-gallery-prev");
+    const nextBtn = document.getElementById("sgm-gallery-next");
+    if (track && dotsWrap && gallery.length) {
+      const slides = [...track.querySelectorAll(".sgm-gallery-slide")];
+      const dots = [...dotsWrap.querySelectorAll(".sgm-gallery-dot")];
+      let idx = 0, timer;
+      const show = (i) => {
+        idx = (i + slides.length) % slides.length;
+        slides.forEach((s, k) => s.classList.toggle("is-active", k === idx));
+        dots.forEach((d, k) => d.classList.toggle("is-active", k === idx));
+      };
+      const next = () => show(idx + 1);
+      const prev = () => show(idx - 1);
+      const restart = () => {
+        clearInterval(timer);
+        if (!rm) timer = setInterval(next, 5000);
+      };
+      prevBtn.addEventListener("click", () => { prev(); restart(); });
+      nextBtn.addEventListener("click", () => { next(); restart(); });
+      dots.forEach((d, k) => d.addEventListener("click", () => { show(k); restart(); }));
+      const wrap = track.closest(".sgm-gallery-slideshow");
+      wrap.addEventListener("mouseenter", () => clearInterval(timer));
+      wrap.addEventListener("mouseleave", restart);
+      let touchX = null;
+      track.addEventListener("touchstart", (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener("touchend", (e) => {
+        if (touchX === null) return;
+        const dx = e.changedTouches[0].clientX - touchX;
+        if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); restart(); }
+        touchX = null;
+      }, { passive: true });
+      restart();
+    }
+
     // lightbox
     const lb = document.getElementById("sgm-lightbox"), lbi = document.getElementById("sgm-lightbox-img"), lbc = document.getElementById("sgm-lightbox-cap");
-    const gal = document.getElementById("sgm-gallery");
-    if (gal && lb) {
-      gal.addEventListener("click", (e) => {
+    if (track && lb) {
+      track.addEventListener("click", (e) => {
         const img = e.target.closest("img"); if (!img) return;
         lbi.src = img.src; lbi.alt = img.alt; lbc.textContent = img.alt;
         lb.style.display = "flex";
